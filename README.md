@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="docs/f1-dashboard.png" alt="F1 Dashboard" width="600">
+</p>
+
 # F1 Dashboard
 
 Live timing dashboard and historical browser for Formula 1 sessions. The repo is a pnpm monorepo with one Vite SPA and one Fastify app/API proxy.
